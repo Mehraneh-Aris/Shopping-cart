@@ -1,0 +1,24 @@
+.product-card{
+    @apply bg-white border-[#DDEBE2] flex flex-col mx-5 py-4 px-6 rounded-xl hover:translate-y-1.5;
+}
+
+.product-image {
+    @apply my-3;
+}
+
+.product-image img {
+    @apply w-[300px] h-[220px] sm:h-[250px] ;
+}
+
+
+.product-info {
+    @apply my-2;
+}
+
+h3 {
+    @apply text-[#263B32] text-base sm:text-lg  py-2;
+}
+
+.add-to-cart-btn {
+    @apply bg-green-600 text-white my-2 py-3 rounded-xl outline-none border-none cursor-pointer  ;
+}

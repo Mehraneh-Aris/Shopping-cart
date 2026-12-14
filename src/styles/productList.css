@@ -1,0 +1,10 @@
+.product-list-container {
+    @apply w-full h-[100vh] bg-[#FFF4E8] flex flex-col justify-center items-center;
+}
+.section-title {
+    @apply text-center text-black text-2xl font-bold my-4 py-4 ;
+}
+
+.product-list {
+    @apply w-3/4 flex ;
+}

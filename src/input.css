@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@import "./styles/productList.css";
+@import "./styles/productCard.css";
+
+*{
+    direction: rtl;
+    box-sizing: border-box;
+}
+
+@theme {
+
+    --breakpoint-sm: 640px;
+    --breakpoint-md: 840px;
+    --breakpoint-lg: 1024px;
+    --breakpoint-xl: 1280px;
+}
