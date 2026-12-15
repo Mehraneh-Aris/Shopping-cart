@@ -1,5 +1,6 @@
 import React from 'react';
 import '../styles/productCard.css'
+import { useCart } from '../context/cartContext';
 import img1 from '../assets/1595236271.jpg';
 import img2 from '../assets/6264961900586(1).jpg';
 import img3 from '../assets/6264961900791(1).jpg';
@@ -13,6 +14,8 @@ const productsImage = {
 
 
 const ProductCard = ({product}) => {
+
+    const {addToCart} = useCart();
     
   return (
    <>
@@ -27,6 +30,7 @@ const ProductCard = ({product}) => {
         </div>
 
         <button
+        onClick={() => addToCart(product)}
         className="add-to-cart-btn">
             افزودن به سبد خرید
         </button>

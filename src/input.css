@@ -1,6 +1,7 @@
 @import "tailwindcss";
 @import "./styles/productList.css";
 @import "./styles/productCard.css";
+@import "./styles/cart.css";
 
 *{
     direction: rtl;

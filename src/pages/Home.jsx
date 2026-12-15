@@ -1,16 +1,17 @@
 import React from 'react';
 import ProductList from '../components/productList'
 import Cart from '../components/cart'
+import {CartProvider} from '../context/cartContext'
 
-console.log('ProductList =', ProductList);
-console.log('Cart =', Cart);
 
 function Home() {
   return (
-    <div>
+    <>
+    <CartProvider>
       <Cart />
       <ProductList />
-    </div>
+    </CartProvider>
+    </>
   );
 }
 
