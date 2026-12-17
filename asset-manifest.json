@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Shopping-cart/static/css/main.d236a27f.css",
+    "main.js": "/Shopping-cart/static/js/main.58b278e2.js",
+    "static/media/1595236271.jpg": "/Shopping-cart/static/media/1595236271.fb90170cf9d7a3db2cb6.jpg",
+    "static/media/6264961900791(1).jpg": "/Shopping-cart/static/media/6264961900791(1).ec64c3ca8fd0d039e1d7.jpg",
+    "static/media/6264961900586(1).jpg": "/Shopping-cart/static/media/6264961900586(1).0602da0b2d58cbd34995.jpg",
+    "index.html": "/Shopping-cart/index.html",
+    "main.d236a27f.css.map": "/Shopping-cart/static/css/main.d236a27f.css.map",
+    "main.58b278e2.js.map": "/Shopping-cart/static/js/main.58b278e2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d236a27f.css",
+    "static/js/main.58b278e2.js"
+  ]
+}
